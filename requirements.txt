@@ -1,0 +1,12 @@
+openai
+python-dotenv
+pyttsx3
+SpeechRecognition
+sounddevice
+numpy
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+python-dateutil
+pypdf
+python-docx
